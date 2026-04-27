@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected state: filled primary blue with rounded corners -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/gender_selected_bg"/>
+            <corners android:radius="12dp"/>
+            <stroke android:width="1.5dp" android:color="@color/primary"/>
+        </shape>
+    </item>
+    <!-- Default state: light blue tint outline -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/gender_unselected_bg"/>
+            <corners android:radius="12dp"/>
+            <stroke android:width="1.5dp" android:color="@color/accent"/>
+        </shape>
+    </item>
+</selector>

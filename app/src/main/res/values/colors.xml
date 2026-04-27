@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="accent">#42A5F5</color>
+
+    <color name="background">#F0F4F8</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- BMI Category colours -->
+    <color name="bmi_underweight">#42A5F5</color>
+    <color name="bmi_normal">#2E7D32</color>
+    <color name="bmi_overweight">#E65100</color>
+    <color name="bmi_obese">#B71C1C</color>
+
+    <!-- Gender selector -->
+    <color name="gender_selected_bg">#1565C0</color>
+    <color name="gender_unselected_bg">#E3F2FD</color>
+    <color name="gender_selected_text">#FFFFFF</color>
+    <color name="gender_unselected_text">#1565C0</color>
+</resources>
